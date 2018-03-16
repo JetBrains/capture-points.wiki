@@ -3,6 +3,8 @@ In IDEA 2018.1 you can use code annotations to setup instrumenting agent for Asy
 Add dependency on the updated jetbrains annotations ([Maven Central](https://mvnrepository.com/artifact/org.jetbrains/annotations/16.0.1))
 and use `@Async.Schedule` and `@Async.Execute` in your code.
 
+You can check the Async annotations class [here](https://github.com/JetBrains/java-annotations/blob/master/common/src/main/java/org/jetbrains/annotations/Async.java).
+
 Debug the example:
 
     import org.jetbrains.annotations.Async;
