@@ -1,5 +1,5 @@
 ### Async Annotations
-In IDEA 2018.1 you can use code annotations to setup instrumenting agent for Async Stacktraces.
+In IDEA 2018.1 you can use code annotations to setup instrumenting agent for debugger Async Stack Traces.
 Add dependency on the updated jetbrains annotations ([Maven Central](https://mvnrepository.com/artifact/org.jetbrains/annotations/latest))
 and use `@Async.Schedule` and `@Async.Execute` in your code.
 
